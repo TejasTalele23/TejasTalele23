@@ -6,11 +6,11 @@
 
 ### 👨‍💻 About Me  
 - 🔭 I’m currently working on **Data Science and Machine Learning projects**  
-- 🌱 I’m currently learning **Deep Learning, Social Media Analytics & Data Visualization**  
+- 🌱 I’m currently learning **Deep Learning & Data Visualization**  
 - 👯 I’m looking to collaborate on **AI, ML, and Analytics based projects**  
 - 🤔 I’m looking for help with **advanced ML models and real-world datasets**  
-- 💬 Ask me about **Python, Data Science, Machine Learning & Social Media Analytics**  
-- 📫 How to reach me: **your_email@gmail.com**  
+- 💬 Ask me about **Python, Data Science, Machine Learning**  
+- 📫 How to reach me: **tejastalele23@gmail.com**  
 - ⚡ Fun fact: **I love turning messy data into meaningful insights 📊**  
 
 ---
@@ -19,7 +19,7 @@
 - **Languages:** Python, C, JavaScript  
 - **Libraries:** NumPy, Pandas, Matplotlib, Scikit-Learn  
 - **Tools:** Jupyter Notebook, Google Colab, VS Code  
-- **Domains:** Data Science, Machine Learning, Social Media Analytics  
+- **Domains:** Data Science, Machine Learning
 
 ---
 
