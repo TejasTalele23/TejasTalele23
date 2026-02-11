@@ -47,23 +47,19 @@
 
 ---
 
-### 📊 GitHub Stats  
-![Tejas's GitHub stats](https://github-readme-stats.vercel.app/api?username=TejasTalele23&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TejasTalele23&layout=compact&theme=dark)
-
----
-
 ### 🔥 GitHub Streak  
 ![GitHub Streak](https://streak-stats.demolab.com?user=TejasTalele23&theme=dark)
 
 ---
 
-### 🌐 Connect with me  
-- 💼 LinkedIn: www.linkedin.com/in/tejastalele
-- 🐙 GitHub: https://github.com/TejasTalele23  
-- 📧 Email: tejastalele23@gmail.com  
-
 ---
 
-⭐ *Thanks for visiting my GitHub profile!*  
+### 🌐 Contact Me  
+
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejastalele23@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tejastalele)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/tejastalele_23)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/TejasTalele23)
+---
+
+⭐ *Thanks for visiting my GitHub — let’s connect and create!*  
